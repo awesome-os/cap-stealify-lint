@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.awesome-os.cap-stealify-lint",
+  "name": "Awesome-OS Stealify Lint Capability",
+  "version": "0.0.0-ta0c9fb67.1535e45a.b249c323.0",
+  "license": "Apache-2.0",
+  "author": "awesome-os",
+  "description": "Zero-dependency CLI and library enforcing the 6 Stealify lint rules from awesome-os/.stealify-rules/ (Gap #6 from awesome-os#105).",
+  "kinds": [
+    "toolchain",
+    "library",
+    "cli"
+  ],
+  "isolation": "section",
+  "zone": "toolchain",
+  "plane": "core",
+  "specialize": false,
+  "provides": [
+    "lint.getRules",
+    "lint.source",
+    "lint.directory"
+  ],
+  "requires": [],
+  "entryPoints": {
+    "main": "src/index.mts",
+    "cli": "src/cli.mts",
+    "capability": "src/capability.mts"
+  },
+  "triplet": {
+    "abi": "a0c9fb67",
+    "signature": "1535e45a",
+    "impl": "b249c323"
+  }
+}

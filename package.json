@@ -1,0 +1,23 @@
+{
+  "name": "@awesome-os/cap-stealify-lint",
+  "version": "0.0.0-ta0c9fb67.1535e45a.b249c323.0",
+  "type": "module",
+  "description": "Zero-dependency CLI and library enforcing the 6 Stealify lint rules from awesome-os/.stealify-rules/ (Gap #6 from awesome-os#105).",
+  "bin": {
+    "stealify-lint": "./src/cli.mts"
+  },
+  "exports": {
+    ".": "./src/index.mts",
+    "./capability": "./src/capability.mts",
+    "./rules": "./src/rules.mts",
+    "./linter": "./src/linter.mts",
+    "./cli": "./src/cli.mts"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mts"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "Apache-2.0"
+}
